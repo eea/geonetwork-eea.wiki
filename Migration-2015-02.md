@@ -16,3 +16,10 @@ The data directory content changed:
 * Add jdbc.properties (loaded from WEB-INF/config-db/eea-jdbc-config.xml)
 * Update config.xml (removed db and gui configuration)
 * Remove old catalogue-props.xml
+
+
+
+## Harvesting
+
+* Recreate harvester configuration from admin interface.
+ * "anonymizer?protocol=EEA&email=eea.enquiries@eea.europa.eu&thesaurus=EEA
