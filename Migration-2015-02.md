@@ -22,4 +22,5 @@ The data directory content changed:
 ## Harvesting
 
 * Recreate harvester configuration from admin interface.
- * "anonymizer?protocol=EEA&email=eea.enquiries@eea.europa.eu&thesaurus=EEA
+ * Internal harvester
+ * filter to apply: anonymizer?protocol=EEA&amp;email=eea.enquiries@eea.europa.eu&amp;thesaurus=EEA
