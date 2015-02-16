@@ -1,19 +1,23 @@
-## Changes
+# Changes
 
 * New user interface
+* Multinode support which may be relevant for easier maintenance for EEA (Actually SDI publish 4 instances with one node "srv" but another setup could be one webapp with 4 nodes)
 * Db configuration using JPA & Hibernate
-* Not using API service for better HTTPS support (could be activated)
+* Not using API service for better HTTPS support (could be enable/disabled by loading eea-layout-api instead of eea-layout in https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/xslt/base-layout.xsl#L17)
 
+# Migration
+
+Backup first.
 
 ## Db migration
 
-Run the migration script manually before starting the application (See db-migrate-201502.sql).
+Run the migration script manually before starting the application (See https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/WEB-INF/classes/setup/sql-eea/db-migrate-201502.sql).
 
 
 ## Data dir migration
 
 The data directory content changed:
-* Add jdbc.properties (loaded from WEB-INF/config-db/eea-jdbc-config.xml)
+* Add jdbc.properties (loaded from the data directory of each catalogue in https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webResources/WEB-INF/config-db/eea-jdbc-config.xml#L12)
 * Update config.xml (removed db and gui configuration)
 * Remove old catalogue-props.xml
 
@@ -29,7 +33,7 @@ The data directory content changed:
 
 ### Virtual CSW
 
-* Create virtual CSW from admin page
+* Create virtual CSW from admin page (optional)
 
 ```
    <service name="csw-inspire">
@@ -43,7 +47,6 @@ The data directory content changed:
           <param name="filter" value="+_cat:geodatacore"/>
         </class>
       </service>
-
 ```
 
 
