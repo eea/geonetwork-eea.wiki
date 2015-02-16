@@ -2,10 +2,13 @@
 
 * New user interface
 * Db configuration using JPA & Hibernate
+* Not using API service for better HTTPS support (could be activated)
+
 
 ## Db migration
 
 Run the migration script manually before starting the application (See db-migrate-201502.sql).
+
 
 ## Data dir migration
 
