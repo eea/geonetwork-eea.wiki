@@ -18,9 +18,32 @@ The data directory content changed:
 * Remove old catalogue-props.xml
 
 
+## After application startup
 
-## Harvesting
+### Harvesting
 
 * Recreate harvester configuration from admin interface.
  * Internal harvester
  * filter to apply: anonymizer?protocol=EEA&amp;email=eea.enquiries@eea.europa.eu&amp;thesaurus=EEA
+
+
+### Virtual CSW
+
+* Create virtual CSW from admin page
+
+```
+   <service name="csw-inspire">
+        <class name=".services.main.CswDiscoveryDispatcher">
+          <param name="filter" value="+inspirerelated:on"/>
+        </class>
+      </service>
+      
+      <service name="csw-geoss">
+        <class name=".services.main.CswDiscoveryDispatcher">
+          <param name="filter" value="+_cat:geodatacore"/>
+        </class>
+      </service>
+
+```
+
+
