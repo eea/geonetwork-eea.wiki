@@ -1,0 +1,15 @@
+## Changes
+
+* New user interface
+* Db configuration using JPA & Hibernate
+
+## Db migration
+
+Run the migration script manually before starting the application (See db-migrate-201502.sql).
+
+## Data dir migration
+
+The data directory content changed:
+* Add jdbc.properties (loaded from WEB-INF/config-db/eea-jdbc-config.xml)
+* Update config.xml (removed db and gui configuration)
+* Remove old catalogue-props.xml
