@@ -5,6 +5,10 @@
 * Db configuration using JPA & Hibernate
 * Not using API service for better HTTPS support (could be enable/disabled by loading eea-layout-api instead of eea-layout in https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/xslt/base-layout.xsl#L17)
 
+# Download
+
+Download latest WAR http://file.titellus.net/eea-catalogues.tar.gz
+
 # Migration
 
 Backup first.
