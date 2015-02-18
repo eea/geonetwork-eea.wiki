@@ -26,13 +26,14 @@ Backup data directory.
 
 * server.xml
  * URIEncoding="UTF-8" should be defined for connector used
-* Add JAVA_OPTS
+* Add JAVA_OPTS to /etc/sysconfig/tomcat
 ```
-export CATALOGUE_DATA_DIR=/gn_data
-export JAVA_OPTS="$JAVA_OPTS -Dinternal-catalogue.data.dir=$CATALOGUE_DATA_DIR/internal-catalogue"
-export JAVA_OPTS="$JAVA_OPTS -Deditor-catalogue.data.dir=$CATALOGUE_DATA_DIR/editor-catalogue"
-export JAVA_OPTS="$JAVA_OPTS -Dcatalogue.data.dir=$CATALOGUE_DATA_DIR/catalogue"
-export JAVA_OPTS="$JAVA_OPTS -Dmap-catalogue.data.dir=$CATALOGUE_DATA_DIR/map-catalogue"
+CATALOGUE_DATA_DIR=/var/local/gn_data
+JAVA_OPTS="$JAVA_OPTS -Xms=2g -Xmx=2g -XX:MaxPermSize=512m"
+JAVA_OPTS="$JAVA_OPTS -Dinternal-catalogue.data.dir=$CATALOGUE_DATA_DIR/internal-catalogue"
+JAVA_OPTS="$JAVA_OPTS -Deditor-catalogue.data.dir=$CATALOGUE_DATA_DIR/editor-catalogue"
+JAVA_OPTS="$JAVA_OPTS -Dcatalogue.data.dir=$CATALOGUE_DATA_DIR/catalogue"
+JAVA_OPTS="$JAVA_OPTS -Dmap-catalogue.data.dir=$CATALOGUE_DATA_DIR/map-catalogue"
 ```
  
 
