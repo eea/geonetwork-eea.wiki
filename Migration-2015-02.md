@@ -11,7 +11,17 @@ Download latest WAR http://file.titellus.net/eea-catalogues.tar.gz
 
 # Migration
 
-Backup first.
+Backup database first:
+* Backup in pgadmin using Tar format
+* Create new db
+* Load plpgsql language using 'createlang plpgsql dbname'
+* Load backup using pgadmin
+
+Backup webapps.
+
+Backup data directory.
+
+
 
 ## Db migration
 
