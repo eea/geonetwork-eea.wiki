@@ -22,7 +22,6 @@ Backup webapps.
 Backup data directory.
 
 
-
 ## Db migration
 
 Run the migration script manually before starting the application (See https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/WEB-INF/classes/setup/sql-eea/db-migrate-201502.sql).
@@ -34,6 +33,14 @@ The data directory content changed:
 * Add jdbc.properties (loaded from the data directory of each catalogue in https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webResources/WEB-INF/config-db/eea-jdbc-config.xml#L12)
 * Update config.xml (removed db and gui configuration)
 * Remove old catalogue-props.xml
+* Remove old index directory
+* Remove old stat images
+
+```
+rm -fr data/resources/images/statTmp
+rm catalogue-props.xml
+
+```
 
 
 ## After application startup
