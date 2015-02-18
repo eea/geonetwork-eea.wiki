@@ -52,8 +52,11 @@ The data directory content changed:
 * Remove old stat images
 
 ```
-rm -fr data/resources/images/statTmp
 rm catalogue-props.xml
+rm -fr index
+rm -fr config/codelist
+rm -fr config/schemaplugin-uri-catalog.xml
+rm -fr data/resources/images/statTmp
 
 ```
 
