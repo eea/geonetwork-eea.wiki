@@ -22,6 +22,20 @@ Backup webapps.
 Backup data directory.
 
 
+# Tomcat configuration check
+
+* server.xml
+ * URIEncoding="UTF-8" should be defined for connector used
+* Add JAVA_OPTS
+```
+export CATALOGUE_DATA_DIR=/gn_data
+export JAVA_OPTS="$JAVA_OPTS -Dinternal-catalogue.data.dir=$CATALOGUE_DATA_DIR/internal-catalogue"
+export JAVA_OPTS="$JAVA_OPTS -Deditor-catalogue.data.dir=$CATALOGUE_DATA_DIR/editor-catalogue"
+export JAVA_OPTS="$JAVA_OPTS -Dcatalogue.data.dir=$CATALOGUE_DATA_DIR/catalogue"
+export JAVA_OPTS="$JAVA_OPTS -Dmap-catalogue.data.dir=$CATALOGUE_DATA_DIR/map-catalogue"
+```
+ 
+
 ## Db migration
 
 Run the migration script manually before starting the application (See https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/WEB-INF/classes/setup/sql-eea/db-migrate-201502.sql).
