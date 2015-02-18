@@ -29,7 +29,7 @@ Backup data directory.
 * Add JAVA_OPTS to /etc/sysconfig/tomcat
 ```
 CATALOGUE_DATA_DIR=/var/local/gn_data
-JAVA_OPTS="$JAVA_OPTS -Xms=4g -Xmx=4g -XX:MaxPermSize=512m"
+JAVA_OPTS="$JAVA_OPTS -Xms=3g -Xmx=3g -XX:MaxPermSize=512m"
 JAVA_OPTS="$JAVA_OPTS -Dinternal-catalogue.data.dir=$CATALOGUE_DATA_DIR/internal-catalogue"
 JAVA_OPTS="$JAVA_OPTS -Deditor-catalogue.data.dir=$CATALOGUE_DATA_DIR/editor-catalogue"
 JAVA_OPTS="$JAVA_OPTS -Dcatalogue.data.dir=$CATALOGUE_DATA_DIR/catalogue"
