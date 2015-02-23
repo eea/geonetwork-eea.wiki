@@ -67,7 +67,11 @@ rm -fr data/resources/images/statTmp
 
 * Recreate harvester configuration from admin interface.
  * Internal harvester
- * filter to apply: anonymizer?protocol=EEA&amp;email=eea.enquiries@eea.europa.eu&amp;thesaurus=EEA
+ * filter to apply: 
+
+```
+anonymizer?protocol=EEA&amp;email=eea.enquiries@eea.europa.eu&amp;thesaurus=EEA
+```
 
 
 ### Virtual CSW
