@@ -56,7 +56,9 @@ or in PgAdmin
 
 # Update WAR
 
-Use Tomcat manager to undeploy and deploy the new WAR.
+Use Tomcat manager to:
+* undeploy 
+* deploy the new WAR with context path ```/catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/catalogue.war```.
 
 # Start/Stop tomcat
 
