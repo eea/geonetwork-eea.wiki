@@ -10,7 +10,7 @@ mkdir $TODAY_DATE
 cd $TODAY_DATE
 
 wget http://files.titellus.net/geonetwork/eea/eea-catalogues.tar.gz
-tar xvfz eea-catalogues.tar.gz
+tar zxf eea-catalogues.tar.gz
 
 # Backup database
 
