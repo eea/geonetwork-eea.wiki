@@ -53,21 +53,14 @@ or in PgAdmin
 * open SQL windows and use it to apply the changes.
 
 
-# Stop tomcat
-
-```
-pkill -fr tomcat apache-tomcat-7.0.59-catalogues
-```
 
 # Update WAR
 
-```
-rm $CATALINA_HOME/webapps/*
-cp $CATALOG_DIR/$todaydate/target/*.war $CATALINA_HOME/webapps/.
-```
+Use Tomcat manager to undeploy and deploy the new WAR.
 
-# Start tomcat
+# Start/Stop tomcat
 
 ```
+pkill -fr tomcat apache-tomcat-7.0.59-catalogues
 service tomcat-catalogues start
 ```
