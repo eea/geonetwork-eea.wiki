@@ -2,8 +2,13 @@
 * Download WAR files from http://files.titellus.net/geonetwork/eea/
 
 ```
-export CATALOG_DIR=/var/local/catalogue
+export CATALOG_DIR=/home/paul/deliveries
 cd $CATALOG_DIR
+
+TODAY_DATE=$(date +%Y%m%d)
+mkdir $TODAY_DATE
+cd $TODAY_DATE
+
 wget http://files.titellus.net/geonetwork/eea/eea-catalogues.tar.gz
 tar xvfz eea-catalogues.tar.gz
 
