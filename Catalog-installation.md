@@ -56,8 +56,7 @@ or in PgAdmin
 # Stop tomcat
 
 ```
-
-service tomcat-catalogues stop
+pkill -fr tomcat apache-tomcat-7.0.59-catalogues
 ```
 
 # Update WAR
