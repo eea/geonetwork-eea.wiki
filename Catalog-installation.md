@@ -15,13 +15,21 @@ tar zxf eea-catalogues.tar.gz
 
 # Backup databases
 
+```
 dblist="geonetwork_sdi geonetwork_sdi_public geonetwork_sdi_editor"
 dbserver=iguana.eea.europa.eu
 dbuser=geonetwork
 for db in $dblist; do
   pg_dump -h $dbserver -p 5432 -U $dbuser -f $db_$todaydate.tar -F t -v --inserts  $db
 done;
-
+```
+or in PgAdmin
+* connect to Iguana
+* Backup database (right click on database name)
+ * Format: Tar
+ * Encoding: UTF-8
+ * Rolename: geonetwork
+ * File: Location ? 
 
 # Migrate database if needed
 
