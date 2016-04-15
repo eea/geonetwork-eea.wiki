@@ -57,7 +57,7 @@ or in PgAdmin
 
 ```
 
-service tomcat stop
+service tomcat-catalogues stop
 ```
 
 # Update WAR
@@ -70,5 +70,5 @@ cp $CATALOG_DIR/$todaydate/target/*.war $CATALINA_HOME/webapps/.
 # Start tomcat
 
 ```
-
+service tomcat-catalogues start
 ```
