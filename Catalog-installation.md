@@ -1,3 +1,5 @@
+# Download new version
+
 * Catalog are created on every commit by http://ci.titellus.net/job/GeoNetwork-eea/
 * Download WAR files from http://files.titellus.net/geonetwork/eea/
 
@@ -11,6 +13,7 @@ cd $todaydate
 
 wget http://files.titellus.net/geonetwork/eea/eea-catalogues.tar.gz
 tar zxf eea-catalogues.tar.gz
+```
 
 
 # Backup databases
@@ -23,6 +26,7 @@ for db in $dblist; do
   pg_dump -h $dbserver -p 5432 -U $dbuser -f $db_$todaydate.tar -F t -v --inserts  $db
 done;
 ```
+
 or in PgAdmin
 * connect to Iguana
 * Backup database (right click on database name)
@@ -33,19 +37,26 @@ or in PgAdmin
 
 # Migrate database if needed
 
+```
 wget https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/WEB-INF/classes/setup/sql-eea/db-migrate-201604.sql
 for db in $dblist; do
   psql -h $dbserver -p 5432 -U $dbuser -f db-migrate-201604.sql $db
 done;
+```
 
 
 # Stop tomcat
 
+```
 service tomcat
+```
 
 # Update WAR
 
+```
+```
+
 # Start tomcat
 
-
+```
 ```
