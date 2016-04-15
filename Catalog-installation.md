@@ -37,6 +37,8 @@ or in PgAdmin
 
 # Migrate database if needed
 
+Note: do not use postgres, use the owner (ie. geonetwork)
+
 ```
 wget https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/WEB-INF/classes/setup/sql-eea/db-migrate-201604.sql
 for db in $dblist; do
