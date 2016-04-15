@@ -46,6 +46,11 @@ for db in $dblist; do
 done;
 ```
 
+or in PgAdmin
+* connect to Iguana
+* connect to target database
+* open SQL windows and use it to apply the changes.
+
 
 # Stop tomcat
 
