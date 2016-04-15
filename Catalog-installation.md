@@ -12,7 +12,13 @@ cd $TODAY_DATE
 wget http://files.titellus.net/geonetwork/eea/eea-catalogues.tar.gz
 tar zxf eea-catalogues.tar.gz
 
-# Backup database
+
+# Backup databases
+
+for db in sdi_internal sdi_public
+do
+  pg_dump -h localhost -p 5432 -U catalogue -f $db -F t -v --inserts  $db
+done;
 
 # Migrate database if needed
 
