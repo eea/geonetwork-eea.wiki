@@ -5,9 +5,9 @@
 export CATALOG_DIR=/home/paul/deliveries
 cd $CATALOG_DIR
 
-TODAY_DATE=$(date +%Y%m%d)
-mkdir $TODAY_DATE
-cd $TODAY_DATE
+todaydate=$(date +%Y%m%d)
+mkdir $todaydate
+cd $todaydate
 
 wget http://files.titellus.net/geonetwork/eea/eea-catalogues.tar.gz
 tar zxf eea-catalogues.tar.gz
@@ -15,17 +15,19 @@ tar zxf eea-catalogues.tar.gz
 
 # Backup databases
 
-dblist="sdi_internal sdi_public"
-for db in dblist; do
-  pg_dump -h localhost -p 5432 -U catalogue -f $db -F t -v --inserts  $db
+dblist="geonetwork_sdi geonetwork_sdi_public geonetwork_sdi_editor"
+dbserver=iguana.eea.europa.eu
+dbuser=geonetwork
+for db in $dblist; do
+  pg_dump -h $dbserver -p 5432 -U $dbuser -f $db_$todaydate.tar -F t -v --inserts  $db
 done;
 
 
 # Migrate database if needed
 
 wget https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/WEB-INF/classes/setup/sql-eea/db-migrate-201604.sql
-for db in dblist; do
-  psql -h localhost -p 5432 -U catalogue -f db-migrate-201604.sql $db
+for db in $dblist; do
+  psql -h $dbserver -p 5432 -U $dbuser -f db-migrate-201604.sql $db
 done;
 
 
