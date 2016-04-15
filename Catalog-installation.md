@@ -33,7 +33,7 @@ or in PgAdmin
  * Format: Tar
  * Encoding: UTF-8
  * Rolename: geonetwork
- * File: Location ? 
+ * File: in .../EEA-SDI/catalogue_backup/xyz.tar
 
 # Migrate database if needed
 
