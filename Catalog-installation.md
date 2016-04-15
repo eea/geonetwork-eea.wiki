@@ -15,16 +15,23 @@ tar zxf eea-catalogues.tar.gz
 
 # Backup databases
 
-for db in sdi_internal sdi_public
-do
+dblist="sdi_internal sdi_public"
+for db in dblist; do
   pg_dump -h localhost -p 5432 -U catalogue -f $db -F t -v --inserts  $db
 done;
 
+
 # Migrate database if needed
 
-# Backup webapps
+wget https://github.com/eea/geonetwork-eea/blob/eea-develop/web/src/main/webapp/WEB-INF/classes/setup/sql-eea/db-migrate-201604.sql
+for db in dblist; do
+  psql -h localhost -p 5432 -U catalogue -f db-migrate-201604.sql $db
+done;
+
 
 # Stop tomcat
+
+service tomcat
 
 # Update WAR
 
