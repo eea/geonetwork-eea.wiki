@@ -73,7 +73,7 @@ sudo /etc/init.d/tomcat-catalogues start
 
 # Check the app is running
 
-* https://sdi.eea.europa.eu/catalogue/
+* http://sdi.eea.europa.eu/catalogue/
 * https://sdi.eea.europa.eu/internal-catalogue/
 * https://sdi.eea.europa.eu/editor-catalogue/
 
