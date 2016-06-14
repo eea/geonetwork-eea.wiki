@@ -65,9 +65,17 @@ pkill -fr tomcat apache-tomcat-7.0.59-catalogues
 ```
 sudo /etc/init.d/tomcat-catalogues start
 ```
-* deploy the new WAR with context path ```/catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/catalogue.war```.
+* deploy the new WARs with:
+ * context path ```/catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/catalogue.war```.
+ * context path ```/internal-catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/internal-catalogue.war```.
+ * context path ```/editor-catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/editor-catalogue.war```.
 
 
+# Check the app is running
+
+* https://sdi.eea.europa.eu/catalogue/
+* https://sdi.eea.europa.eu/internal-catalogue/
+* https://sdi.eea.europa.eu/editor-catalogue/
 
 # Check the log files
 
