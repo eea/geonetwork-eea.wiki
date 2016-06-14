@@ -66,3 +66,13 @@ pkill -fr tomcat apache-tomcat-7.0.59-catalogues
 sudo /etc/init.d/tomcat-catalogues start
 ```
 * deploy the new WAR with context path ```/catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/catalogue.war```.
+
+
+
+# Check the log files
+
+In a console, run:
+```
+tail -f /var/local/www-logs/tomcat-catalogues/catalina.out
+```
+CTRL+C to stop.
