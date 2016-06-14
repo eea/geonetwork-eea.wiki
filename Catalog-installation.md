@@ -53,16 +53,16 @@ or in PgAdmin
 * open SQL windows and use it to apply the changes.
 
 
-
 # Update WAR
 
 Use Tomcat manager to:
-* undeploy 
-* deploy the new WAR with context path ```/catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/catalogue.war```.
-
-# Start/Stop tomcat
-
+* undeploy catalogue, internal-catalogue, editor-catalogue
+* stop Tomcat
 ```
 pkill -fr tomcat apache-tomcat-7.0.59-catalogues
-service tomcat-catalogues start
 ```
+* start Tomcat
+```
+sudo /etc/init.d/tomcat-catalogues start
+```
+* deploy the new WAR with context path ```/catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/catalogue.war```.
