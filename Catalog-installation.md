@@ -16,6 +16,9 @@ tar zxf eea-catalogues.tar.gz
 ```
 
 
+
+
+
 # Backup databases
 
 ```
@@ -53,7 +56,7 @@ or in PgAdmin
 * open SQL windows and use it to apply the changes.
 
 
-# Update WAR
+# Update WAR with Tomcat manager
 
 Use Tomcat manager to:
 * undeploy catalogue, internal-catalogue, editor-catalogue
@@ -69,6 +72,15 @@ sudo /etc/init.d/tomcat-catalogues start
  * context path ```/catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/catalogue.war```.
  * context path ```/internal-catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/internal-catalogue.war```.
  * context path ```/editor-catalogue```, WAR file ```/home/paul/deliveries/$todaydate/target/editor-catalogue.war```.
+
+
+# Update WAR manually
+
+```
+pkill -fr tomcat apache-tomcat-7.0.59-catalogues
+cp /home/paul/deliveries/$todaydate/target/*.war /usr/local/share/applications/apache-tomcat-7.0.59-catalogue/webapps/.
+sudo /etc/init.d/tomcat-catalogues start
+```
 
 
 # Check the app is running
