@@ -62,7 +62,7 @@ Use Tomcat manager to:
 * undeploy catalogue, internal-catalogue, editor-catalogue
 * stop Tomcat
 ```
-pkill -fr tomcat apache-tomcat-7.0.59-catalogues
+sudo pkill -fu tomcat apache-tomcat-7.0.59-catalogues
 ```
 * start Tomcat
 ```
