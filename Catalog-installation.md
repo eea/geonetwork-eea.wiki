@@ -81,7 +81,7 @@ sudo /etc/init.d/tomcat-catalogues start
 
 ```
 pkill -fr tomcat apache-tomcat-7.0.59-catalogues
-cp /home/paul/deliveries/$todaydate/target/*.war /usr/local/share/applications/apache-tomcat-7.0.59-catalogue/webapps/.
+cp /home/paul/deliveries/$todaydate/target/*.war /usr/local/share/applications/apache-tomcat-7.0.59-catalogues/webapps/.
 sudo /etc/init.d/tomcat-catalogues start
 ```
 
