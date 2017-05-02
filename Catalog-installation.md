@@ -40,6 +40,7 @@ or in PgAdmin
  * File: in .../EEA-SDI/catalogue_backup/xyz.tar
 
 # Migrate database if needed
+Check if any SQL migration scripts available: https://github.com/eea/geonetwork-eea/tree/3.2.x/web/src/main/webapp/WEB-INF/classes/setup/sql-eea
 
 Note: do not use postgres, use the owner (ie. geonetwork)
 
