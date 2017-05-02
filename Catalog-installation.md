@@ -28,7 +28,7 @@ dblist="geonetwork_sdi geonetwork_sdi_public geonetwork_sdi_editor"
 dbserver=iguana.eea.europa.eu
 dbuser=geonetwork
 for db in $dblist; do
-  pg_dump -h $dbserver -p 5432 -U $dbuser --role $dbuser -f $db_$todaydate.tar --format tar --blobs --encoding UTF8 -v --inserts  $db
+  pg_dump -h $dbserver -p 5432 -U $dbuser --role $dbuser -f $db\_$todaydate.tar --format tar --blobs --encoding UTF8 -v --inserts  $db
 done;
 ```
 
