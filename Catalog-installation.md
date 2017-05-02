@@ -21,7 +21,9 @@ tar zxf eea-catalogues-3.2.x.tar.gz
 
 # Backup databases
 
+
 ```
+cd /var/local/postgresql/backups
 dblist="geonetwork_sdi geonetwork_sdi_public geonetwork_sdi_editor"
 dbserver=iguana.eea.europa.eu
 dbuser=geonetwork
