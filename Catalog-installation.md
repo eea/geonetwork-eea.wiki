@@ -12,7 +12,7 @@ mkdir $todaydate
 cd $todaydate
 
 wget http://files.titellus.net/geonetwork/eea/eea-catalogues-3.2.x.tar.gz 
-tar zxf eea-catalogues.tar.gz
+tar zxf eea-catalogues-3.2.x.tar.gz 
 ```
 
 
